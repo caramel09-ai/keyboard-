@@ -20,7 +20,7 @@ jobs:
       - name: Extract source ZIP
         run: |
           mkdir -p source
-          unzip -q OfflineKeyboard-source-haptics-fix.zip -d source
+          unzip -q OfflineKeyboard-number-row-fix-source.zip -d source
 
       - name: Find Gradle wrapper
         id: gradle
